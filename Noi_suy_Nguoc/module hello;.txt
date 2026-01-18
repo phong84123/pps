@@ -1,0 +1,6 @@
+module hello;
+  initial begin
+    $display("Hello, World! Icarus Verilog is working.");
+    $finish;
+  end
+endmodule
